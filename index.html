@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Soubhratra Panja · Interactive projects</title>
+    <meta
+      name="description"
+      content="Explore Soubhratra Panja’s interactive simulations, planning tools and creative experiments."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <nav>
+          <a class="brand" href="./"><span>SP</span> Soubhratra Panja</a
+          ><a href="https://github.com/Soubhratra-Panja">GitHub ↗</a>
+        </nav>
+        <div class="hero">
+          <div>
+            <p class="tag">Selected work</p>
+            <h1>Interactive<br />projects<span>.</span></h1>
+            <p>
+              Explore quantum geometry, turn a hike into a print, or send a friend a little game.
+            </p>
+          </div>
+          <canvas id="waves" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </header>
+    <main class="shell" id="projects">
+      <div class="bar">
+        <strong id="count" role="status">7 projects</strong>
+        <div id="filters" hidden role="group" aria-label="Filter projects">
+          <button aria-pressed="true">All</button><button>Simulations</button
+          ><button>Planning</button><button>Creative</button>
+        </div>
+      </div>
+      <section id="grid" aria-label="Projects">
+        <article data-category="Simulations">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/quantum-loom/"
+            aria-label="Open Quantum Loom"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/quantum-loom/main/preview.png"
+              alt="Colored quantum fibers twisting into a closed loop"
+              width="660"
+              height="390"
+          /></a>
+          <div class="body">
+            <div class="caption">Simulations <span>01</span></div>
+            <h2><a href="https://soubhratra-panja.github.io/quantum-loom/">Quantum Loom</a></h2>
+            <p>Draw a qubit path, rotate its 3D weave and compare interference patterns.</p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/quantum-loom/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/quantum-loom"
+                aria-label="Quantum Loom source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Creative">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/wishfold/"
+            aria-label="Open Wishfold"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/wishfold/main/studio.jpg"
+              alt="A greeting card editor with a snowy cabin illustration"
+              width="660"
+              height="390"
+          /></a>
+          <div class="body">
+            <div class="caption">Creative <span>02</span></div>
+            <h2><a href="https://soubhratra-panja.github.io/wishfold/">Wishfold</a></h2>
+            <p>
+              Write and illustrate a greeting, seal it in an envelope and share a playable card.
+            </p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/wishfold/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/wishfold"
+                aria-label="Wishfold source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Simulations">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/sequence-foundry/"
+            aria-label="Open Sequence Foundry"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/sequence-foundry/main/preview.svg"
+              alt="Two return sequences plotted over eight years"
+              width="660"
+              height="390"
+          /></a>
+          <div class="body">
+            <div class="caption">Simulations <span>03</span></div>
+            <h2>
+              <a href="https://soubhratra-panja.github.io/sequence-foundry/">Sequence Foundry</a>
+            </h2>
+            <p>
+              Replay portfolio withdrawals and see how the order of returns changes the outcome.
+            </p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/sequence-foundry/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/sequence-foundry"
+                aria-label="Sequence Foundry source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Planning">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/handoff-compass/"
+            aria-label="Open Handoff Compass"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/handoff-compass/main/interface.jpg"
+              alt="Team availability bands and ranked meeting times"
+              width="660"
+              height="390"
+              loading="lazy"
+          /></a>
+          <div class="body">
+            <div class="caption">Planning <span>04</span></div>
+            <h2>
+              <a href="https://soubhratra-panja.github.io/handoff-compass/">Handoff Compass</a>
+            </h2>
+            <p>Find meeting times across time zones and rotate early starts and late finishes.</p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/handoff-compass/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/handoff-compass"
+                aria-label="Handoff Compass source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Simulations">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/toolpool-lab/"
+            aria-label="Open Toolpool Lab"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/toolpool-lab/main/interface.jpg"
+              alt="Side by side loan policies and a chart of inventory requirements"
+              width="660"
+              height="390"
+              loading="lazy"
+          /></a>
+          <div class="body">
+            <div class="caption">Simulations <span>05</span></div>
+            <h2><a href="https://soubhratra-panja.github.io/toolpool-lab/">Toolpool Lab</a></h2>
+            <p>Test loan rules and repairs to find how many tools a community library needs.</p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/toolpool-lab/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/toolpool-lab"
+                aria-label="Toolpool Lab source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Creative">
+          <a
+            class="cover"
+            href="https://soubhratra-panja.github.io/route-ribbon/"
+            aria-label="Open Route Ribbon"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/route-ribbon/main/interface.jpg"
+              alt="A green elevation profile with a highlighted climb"
+              width="660"
+              height="390"
+              loading="lazy"
+          /></a>
+          <div class="body">
+            <div class="caption">Creative <span>06</span></div>
+            <h2><a href="https://soubhratra-panja.github.io/route-ribbon/">Route Ribbon</a></h2>
+            <p>
+              Turn a GPX track into a printable elevation profile and locate the steepest climb.
+            </p>
+            <div class="actions">
+              <a href="https://soubhratra-panja.github.io/route-ribbon/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/route-ribbon"
+                aria-label="Route Ribbon source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-category="Planning">
+          <a
+            class="cover"
+            href="https://soubhratra-travel.pages.dev/"
+            aria-label="Open Travel by Soubhratra"
+            ><img
+              src="https://raw.githubusercontent.com/Soubhratra-Panja/soubhratra-travel/main/interface.jpg"
+              alt="A Kerala houseboat and a gallery of destinations in India"
+              width="660"
+              height="390"
+              loading="lazy"
+          /></a>
+          <div class="body">
+            <div class="caption">Planning <span>07</span></div>
+            <h2><a href="https://soubhratra-travel.pages.dev/">Travel by Soubhratra</a></h2>
+            <p>Explore places across India and see how far a group travel budget can stretch.</p>
+            <div class="actions">
+              <a href="https://soubhratra-travel.pages.dev/"
+                >Open app <span aria-hidden="true">↗</span></a
+              ><a
+                href="https://github.com/Soubhratra-Panja/soubhratra-travel"
+                aria-label="Travel by Soubhratra source code"
+                >Source code</a
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="shell">
+      <a href="https://github.com/Soubhratra-Panja">Soubhratra Panja on GitHub ↗</a
+      ><a href="#">Back to top ↑</a>
+    </footer>
+    <script src="gallery.js"></script>
+  </body>
+</html>
