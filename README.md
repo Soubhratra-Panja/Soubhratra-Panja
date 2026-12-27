@@ -16,6 +16,7 @@
 | [Route Ribbon](https://soubhratra-panja.github.io/route-ribbon/) | Turn a GPX track into a printable elevation profile and locate the steepest climb. | [Code](https://github.com/Soubhratra-Panja/route-ribbon) |
 | [Travel by Soubhratra](https://soubhratra-travel.pages.dev/) | Explore places across India and see how far a group travel budget can stretch. | [Code](https://github.com/Soubhratra-Panja/soubhratra-travel) |
 | [Stowloom](https://soubhratra-panja.github.io/stowloom/) | Check whether your boxes fit, compare spaces and replay a 3D packing plan. | [Code](https://github.com/Soubhratra-Panja/stowloom) |
+| [Dayweft](https://soubhratra-panja.github.io/dayweft/) | Turn notes into a day plan with local AI and see how a late start affects it. | [Code](https://github.com/Soubhratra-Panja/dayweft) |
 
 ## 💫 About Me:
 I am learning 
