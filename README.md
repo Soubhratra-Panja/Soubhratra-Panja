@@ -15,6 +15,7 @@
 | [Toolpool Lab](https://soubhratra-panja.github.io/toolpool-lab/) | Test loan rules and repairs to find how many tools a community library needs. | [Code](https://github.com/Soubhratra-Panja/toolpool-lab) |
 | [Route Ribbon](https://soubhratra-panja.github.io/route-ribbon/) | Turn a GPX track into a printable elevation profile and locate the steepest climb. | [Code](https://github.com/Soubhratra-Panja/route-ribbon) |
 | [Travel by Soubhratra](https://soubhratra-travel.pages.dev/) | Explore places across India and see how far a group travel budget can stretch. | [Code](https://github.com/Soubhratra-Panja/soubhratra-travel) |
+| [Stowloom](https://soubhratra-panja.github.io/stowloom/) | Check whether your boxes fit, compare spaces and replay a 3D packing plan. | [Code](https://github.com/Soubhratra-Panja/stowloom) |
 
 ## 💫 About Me:
 I am learning 
