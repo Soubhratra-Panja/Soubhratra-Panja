@@ -17,6 +17,7 @@
 | [Travel by Soubhratra](https://soubhratra-travel.pages.dev/) | Explore places across India and see how far a group travel budget can stretch. | [Code](https://github.com/Soubhratra-Panja/soubhratra-travel) |
 | [Stowloom](https://soubhratra-panja.github.io/stowloom/) | Check whether your boxes fit, compare spaces and replay a 3D packing plan. | [Code](https://github.com/Soubhratra-Panja/stowloom) |
 | [Dayweft](https://soubhratra-panja.github.io/dayweft/) | Turn notes into a day plan with local AI and see how a late start affects it. | [Code](https://github.com/Soubhratra-Panja/dayweft) |
+| [Prismwalk](https://soubhratra-panja.github.io/prismwalk/) | Trace a path through 16,777,216 RGB colors and export a custom CSS palette. | [Code](https://github.com/Soubhratra-Panja/prismwalk) |
 
 ## 💫 About Me:
 I am learning 
