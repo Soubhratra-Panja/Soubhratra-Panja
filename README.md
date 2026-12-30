@@ -5,8 +5,9 @@
 ## Latest projects
 
 <p>
-  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="49%"></a>
-  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="49%"></a>
+  <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="32%"></a>
+  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="32%"></a>
+  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="32%"></a>
 </p>
 
 ## Explore the projects
@@ -25,6 +26,7 @@
 | [Prismwalk](https://soubhratra-panja.github.io/prismwalk/) | Trace a path through 16,777,216 RGB colors and export a custom CSS palette. | [Code](https://github.com/Soubhratra-Panja/prismwalk) |
 | [WattSpan](https://soubhratra-panja.github.io/wattspan/) | Compare battery schedules to see how long the lights and Wi-Fi can stay on during a power cut. | [Code](https://github.com/Soubhratra-Panja/wattspan) · [Board](https://github.com/users/Soubhratra-Panja/projects/1) |
 | [SunParcel](https://soubhratra-panja.github.io/sunparcel/) | Trace a year of rooftop shadows in 3D and find a spot for each plant based on its light needs. | [Code](https://github.com/Soubhratra-Panja/sunparcel) · [Board](https://github.com/users/Soubhratra-Panja/projects/2) |
+| [MintRelay](https://soubhratra-panja.github.io/mintrelay/) | Design a test coin, split a local validator network and export an ERC-20 development kit. | [Code](https://github.com/Soubhratra-Panja/mintrelay) · [Tests](https://github.com/Soubhratra-Panja/mintrelay/actions/workflows/check.yml) |
 
 ## 💫 About Me:
 I am learning 
