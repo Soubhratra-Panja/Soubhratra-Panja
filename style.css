@@ -173,6 +173,9 @@ article {
   background: #edf0f6;
   border-bottom: 1px solid #dadfe8;
 }
+.cover:has(img[width='1440'][height='800']) {
+  aspect-ratio: 9 / 5;
+}
 .cover img {
   position: absolute;
   inset: 0;
