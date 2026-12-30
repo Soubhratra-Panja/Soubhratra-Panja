@@ -2,11 +2,16 @@
 
 [**Browse my project gallery →**](https://soubhratra-panja.github.io/Soubhratra-Panja/)
 
-[![Browse my project gallery](interface.jpg)](https://soubhratra-panja.github.io/Soubhratra-Panja/)
+## Latest projects
+
+<p>
+  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="49%"></a>
+  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="49%"></a>
+</p>
 
 ## Explore the projects
 
-| Live app | What you can do | Source |
+| Live app | What you can do | Links |
 | --- | --- | --- |
 | [Quantum Loom](https://soubhratra-panja.github.io/quantum-loom/) | Draw a qubit path, rotate its 3D weave and compare interference patterns. | [Code](https://github.com/Soubhratra-Panja/quantum-loom) |
 | [Wishfold](https://soubhratra-panja.github.io/wishfold/) | Write and illustrate a greeting, seal it in an envelope and share a playable card. | [Code](https://github.com/Soubhratra-Panja/wishfold) |
@@ -18,6 +23,8 @@
 | [Stowloom](https://soubhratra-panja.github.io/stowloom/) | Check whether your boxes fit, compare spaces and replay a 3D packing plan. | [Code](https://github.com/Soubhratra-Panja/stowloom) |
 | [Dayweft](https://soubhratra-panja.github.io/dayweft/) | Turn notes into a day plan with local AI and see how a late start affects it. | [Code](https://github.com/Soubhratra-Panja/dayweft) |
 | [Prismwalk](https://soubhratra-panja.github.io/prismwalk/) | Trace a path through 16,777,216 RGB colors and export a custom CSS palette. | [Code](https://github.com/Soubhratra-Panja/prismwalk) |
+| [WattSpan](https://soubhratra-panja.github.io/wattspan/) | Compare battery schedules to see how long the lights and Wi-Fi can stay on during a power cut. | [Code](https://github.com/Soubhratra-Panja/wattspan) · [Board](https://github.com/users/Soubhratra-Panja/projects/1) |
+| [SunParcel](https://soubhratra-panja.github.io/sunparcel/) | Trace a year of rooftop shadows in 3D and find a spot for each plant based on its light needs. | [Code](https://github.com/Soubhratra-Panja/sunparcel) · [Board](https://github.com/users/Soubhratra-Panja/projects/2) |
 
 ## 💫 About Me:
 I am learning 

@@ -220,6 +220,7 @@ h2 {
 }
 .actions {
   margin-top: auto;
+  flex-wrap: wrap;
   font-size: 14px;
   border-top: 1px solid #e8ebf1;
   padding-top: 16px;
