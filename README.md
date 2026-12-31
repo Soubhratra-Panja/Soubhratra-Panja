@@ -5,16 +5,18 @@
 ## Latest projects
 
 <p>
-  <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="24%"></a>
-  <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="24%"></a>
-  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="24%"></a>
-  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="24%"></a>
+  <a href="https://soubhratra-panja.github.io/kerbatlas/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/kerbatlas/main/preview.jpg" alt="Open KerbAtlas — step-free access planner" width="19%"></a>
+  <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="19%"></a>
+  <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="19%"></a>
+  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="19%"></a>
+  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="19%"></a>
 </p>
 
 ## Explore the projects
 
 | Live app | What you can do | Links |
 | --- | --- | --- |
+| [KerbAtlas](https://soubhratra-panja.github.io/kerbatlas/) | Compare up to 16,777,216 combinations of repairs, check who gains step-free access and test path closures. | [Code](https://github.com/Soubhratra-Panja/kerbatlas) · [Tests](https://github.com/Soubhratra-Panja/kerbatlas/actions/workflows/check.yml) |
 | [Tidewire](https://tidewire-chat.pages.dev/) | Exchange encrypted messages and photos, inspect signed blocks and export a chain proof. | [Code](https://github.com/Soubhratra-Panja/tidewire) · [Tests](https://github.com/Soubhratra-Panja/tidewire/actions/workflows/check.yml) |
 | [Quantum Loom](https://soubhratra-panja.github.io/quantum-loom/) | Draw a qubit path, rotate its 3D weave and compare interference patterns. | [Code](https://github.com/Soubhratra-Panja/quantum-loom) |
 | [Wishfold](https://soubhratra-panja.github.io/wishfold/) | Write and illustrate a greeting, seal it in an envelope and share a playable card. | [Code](https://github.com/Soubhratra-Panja/wishfold) |
