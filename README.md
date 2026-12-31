@@ -5,7 +5,7 @@
 ## Latest projects
 
 <p>
-  <a href="https://tidewire.nurturingpeacock64.chatgpt.site/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="24%"></a>
+  <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="24%"></a>
   <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="24%"></a>
   <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="24%"></a>
   <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="24%"></a>
@@ -15,7 +15,7 @@
 
 | Live app | What you can do | Links |
 | --- | --- | --- |
-| [Tidewire](https://tidewire.nurturingpeacock64.chatgpt.site/) | Exchange encrypted messages and photos, inspect signed blocks and export a chain proof. | [Code](https://github.com/Soubhratra-Panja/tidewire) · [Tests](https://github.com/Soubhratra-Panja/tidewire/actions/workflows/check.yml) |
+| [Tidewire](https://tidewire-chat.pages.dev/) | Exchange encrypted messages and photos, inspect signed blocks and export a chain proof. | [Code](https://github.com/Soubhratra-Panja/tidewire) · [Tests](https://github.com/Soubhratra-Panja/tidewire/actions/workflows/check.yml) |
 | [Quantum Loom](https://soubhratra-panja.github.io/quantum-loom/) | Draw a qubit path, rotate its 3D weave and compare interference patterns. | [Code](https://github.com/Soubhratra-Panja/quantum-loom) |
 | [Wishfold](https://soubhratra-panja.github.io/wishfold/) | Write and illustrate a greeting, seal it in an envelope and share a playable card. | [Code](https://github.com/Soubhratra-Panja/wishfold) |
 | [Sequence Foundry](https://soubhratra-panja.github.io/sequence-foundry/) | Replay portfolio withdrawals and see how the order of returns changes the outcome. | [Code](https://github.com/Soubhratra-Panja/sequence-foundry) |
