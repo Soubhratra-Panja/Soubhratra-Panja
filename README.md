@@ -5,18 +5,20 @@
 ## Latest projects
 
 <p>
-  <a href="https://soubhratra-panja.github.io/sparepath/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sparepath/main/preview.jpg" alt="Open Sparepath — account recovery simulator" width="15%"></a>
-  <a href="https://soubhratra-panja.github.io/kerbatlas/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/kerbatlas/main/preview.jpg" alt="Open KerbAtlas — step-free access planner" width="15%"></a>
-  <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="15%"></a>
-  <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="15%"></a>
-  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="15%"></a>
-  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="15%"></a>
+  <a href="https://soubhratra-panja.github.io/reelcircuit/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/reelcircuit/main/preview.jpg" alt="Open ReelCircuit — video workflow editor" width="13%"></a>
+  <a href="https://soubhratra-panja.github.io/sparepath/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sparepath/main/preview.jpg" alt="Open Sparepath — account recovery simulator" width="13%"></a>
+  <a href="https://soubhratra-panja.github.io/kerbatlas/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/kerbatlas/main/preview.jpg" alt="Open KerbAtlas — step-free access planner" width="13%"></a>
+  <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="13%"></a>
+  <a href="https://soubhratra-panja.github.io/mintrelay/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/mintrelay/main/preview.jpg" alt="Open MintRelay — coin studio and local blockchain lab" width="13%"></a>
+  <a href="https://soubhratra-panja.github.io/sunparcel/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sunparcel/main/preview.jpg" alt="Open SunParcel — 3D rooftop garden simulator" width="13%"></a>
+  <a href="https://soubhratra-panja.github.io/wattspan/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/wattspan/main/preview.jpg" alt="Open WattSpan — battery backup planner" width="13%"></a>
 </p>
 
 ## Explore the projects
 
 | Live app | What you can do | Links |
 | --- | --- | --- |
+| [ReelCircuit](https://soubhratra-panja.github.io/reelcircuit/) | Design a workflow for Instagram and Facebook Reels. Render and schedule clips with the local runner. | [Code](https://github.com/Soubhratra-Panja/reelcircuit) · [Tests](https://github.com/Soubhratra-Panja/reelcircuit/actions/workflows/check.yml) |
 | [Sparepath](https://soubhratra-panja.github.io/sparepath/) | Simulate lost devices, trace recovery loops and compare up to 1,024 backup plans in your browser. | [Code](https://github.com/Soubhratra-Panja/sparepath) · [Tests](https://github.com/Soubhratra-Panja/sparepath/actions/workflows/check.yml) |
 | [KerbAtlas](https://soubhratra-panja.github.io/kerbatlas/) | Compare up to 16,777,216 combinations of repairs, check who gains step-free access and test path closures. | [Code](https://github.com/Soubhratra-Panja/kerbatlas) · [Tests](https://github.com/Soubhratra-Panja/kerbatlas/actions/workflows/check.yml) |
 | [Tidewire](https://tidewire-chat.pages.dev/) | Exchange encrypted messages and photos, inspect signed blocks and export a chain proof. | [Code](https://github.com/Soubhratra-Panja/tidewire) · [Tests](https://github.com/Soubhratra-Panja/tidewire/actions/workflows/check.yml) |
