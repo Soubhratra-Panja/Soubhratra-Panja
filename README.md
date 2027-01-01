@@ -5,7 +5,7 @@
 ## Latest projects
 
 <p>
-  <a href="https://soubhratra-panja.github.io/reelcircuit/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/reelcircuit/main/preview.jpg" alt="Open ReelCircuit — video workflow editor" width="13%"></a>
+  <a href="https://reelcircuit.soubhratra-panja-1.workers.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/reelcircuit/main/preview.jpg" alt="Open ReelCircuit — cloud video studio" width="13%"></a>
   <a href="https://soubhratra-panja.github.io/sparepath/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/sparepath/main/preview.jpg" alt="Open Sparepath — account recovery simulator" width="13%"></a>
   <a href="https://soubhratra-panja.github.io/kerbatlas/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/kerbatlas/main/preview.jpg" alt="Open KerbAtlas — step-free access planner" width="13%"></a>
   <a href="https://tidewire-chat.pages.dev/"><img src="https://raw.githubusercontent.com/Soubhratra-Panja/tidewire/main/preview.jpg" alt="Open Tidewire — blockchain messenger" width="13%"></a>
@@ -18,7 +18,7 @@
 
 | Live app | What you can do | Links |
 | --- | --- | --- |
-| [ReelCircuit](https://soubhratra-panja.github.io/reelcircuit/) | Design a workflow for Instagram and Facebook Reels. Render and schedule clips with the local runner. | [Code](https://github.com/Soubhratra-Panja/reelcircuit) · [Tests](https://github.com/Soubhratra-Panja/reelcircuit/actions/workflows/check.yml) |
+| [ReelCircuit](https://reelcircuit.soubhratra-panja-1.workers.dev/) | Render vertical videos, chat with an AI assistant and schedule Instagram and Facebook Reels in the cloud. | [Code](https://github.com/Soubhratra-Panja/reelcircuit) · [Tests](https://github.com/Soubhratra-Panja/reelcircuit/actions/workflows/check.yml) |
 | [Sparepath](https://soubhratra-panja.github.io/sparepath/) | Simulate lost devices, trace recovery loops and compare up to 1,024 backup plans in your browser. | [Code](https://github.com/Soubhratra-Panja/sparepath) · [Tests](https://github.com/Soubhratra-Panja/sparepath/actions/workflows/check.yml) |
 | [KerbAtlas](https://soubhratra-panja.github.io/kerbatlas/) | Compare up to 16,777,216 combinations of repairs, check who gains step-free access and test path closures. | [Code](https://github.com/Soubhratra-Panja/kerbatlas) · [Tests](https://github.com/Soubhratra-Panja/kerbatlas/actions/workflows/check.yml) |
 | [Tidewire](https://tidewire-chat.pages.dev/) | Exchange encrypted messages and photos, inspect signed blocks and export a chain proof. | [Code](https://github.com/Soubhratra-Panja/tidewire) · [Tests](https://github.com/Soubhratra-Panja/tidewire/actions/workflows/check.yml) |
